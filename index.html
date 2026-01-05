@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- favicon -->
+    <link rel="shortcut icon" href="assets/logo.webp" type="image/x-icon">
+    <!-- external css -->
+    <link rel="stylesheet" href="style.css">
+    <!-- CSS By Kishan Patel -->
+    <link rel="stylesheet" href="https://stylixvercelapp.vercel.app/stylix.css">
+    <!-- Remix icons CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css" rel="stylesheet" />
+    <title>Pixora</title>
+</head>
+
+<body>
+    <div id="heart-container"></div>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="center flex justify-center items-center">
+            <h1 onclick="window.location.href='index.html'"><img src="assets/logo.webp" alt=""> Pixora</h1>
+            <ul id="navlinks" class="flex justify-center items-center">
+                <li><a href="#HeroSection">Home</a></li>
+                <li><a href="#Contact">Contact</a></li>
+                <li><a href="imageeditor.html">Get Start</a></li>
+            </ul>
+            <i id="Menuicon" class="ri-menu-4-line"></i>
+        </div>
+    </nav>
+    <!-- dropdown menu -->
+    <div class="dropdown-menu">
+        <div class="close-button">
+            <h1><img src="assets/logo.webp" alt=""> Menu</h1>
+            <i id="closeicon" class="ri-eye-close-fill"></i>
+        </div>
+        <div class="dropdown-content">
+            <ul class="dropdown-links flex justify-center items-center">
+                <li><a href="#HeroSection">Home</a></li>
+                <li><a href="#Contact">Contact</a></li>
+                <li><a href="imageeditor.html">Get Start</a></li>
+            </ul>
+        </div>
+    </div>
+    <section id="HeroSection" class="hero-section">
+        <h1>Pixora Image Editor</h1>
+        <p>Edit Your images with many filters, and beautiful image effect</p>
+        <div class="hero-btn-div">
+            <button onclick="window.location.href='#Contact'" class="btn btn-danger">Contact <i style="color: white;" class="ri-telegram-line"></i></button>
+            <button onclick="window.location.href='imageeditor.html'" class="btn btn-spread-danger">Get Start</button>
+        </div>
+    </section>
+    <section id="Contact" class="contact-section">
+        <h1>Let's Connect</h1>
+        <form id="contactForm">
+            <label for="Name">Name</label>
+            <input type="text" name="name" id="Name" placeholder="Ex: John Doe" required>
+            <label for="Email">Email</label>
+            <input type="email" name="email" id="Email" placeholder="Ex: johndoe@gmail.com" required>
+            <label for="Message">Message</label>
+            <textarea name="message" id="Message" placeholder="Ex: Hello!" required></textarea>
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+    <script src="heart.js"></script>
+    <script src="navbar.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+    </script>
+    <script type="text/javascript">
+        (function () {
+            emailjs.init({
+                publicKey: "eZ8ckA-IQI-C2yKJ6",
+            });
+        })();
+    </script>
+    <script src="emailsend.js"></script>
+</body>
+
+</html>

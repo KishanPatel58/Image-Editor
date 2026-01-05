@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="assets/logo.webp" type="image/x-icon">
+    <link rel="stylesheet" href="editor.css">
+    <link rel="stylesheet" href="style.css">
+    <!-- Remix icons CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css" rel="stylesheet" />
+    <!-- CSS By Kishan Patel -->
+    <link rel="stylesheet" href="https://stylixvercelapp.vercel.app/stylix.css">
+    <title>Pixora | Image Editor</title>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="center flex justify-center items-center">
+            <h1 onclick="window.location.href='index.html'"><img src="assets/logo.webp" alt=""> Pixora</h1>
+            <ul id="navlinks" class="flex justify-center items-center">
+                <li><a href="index.html"><i style="color: white;" class="ri-home-4-line"></i></a></li>
+                <!-- <li><a href="#Contact">Contact</a></li>
+                <li><a href="imageeditor.html">Start</a></li> -->
+            </ul>
+            <i id="Menuicon" class="ri-menu-4-line"></i>
+        </div>
+    </nav>
+    <!-- dropdown menu -->
+    <div class="dropdown-menu">
+        <div class="close-button">
+            <h1><img src="assets/logo.webp" alt=""> Menu</h1>
+            <i id="closeicon" class="ri-eye-close-fill"></i>
+        </div>
+        <div class="dropdown-content">
+            <ul class="dropdown-links flex justify-center items-center">
+                <li><a href="index.html"><i style="color: white;" class="ri-home-4-line"></i></a></li>
+                <!-- <li><a href="#Contact">Contact</a></li>
+                <li><a href="imageeditor.html">Start</a></li> -->
+            </ul>
+        </div>
+    </div>
+    <section class="editing-section">
+        <div class="left-panel">
+            <div class="top-panel">
+                <label for="chooseimage" class="imageinput btn btn-light">
+                    Browse Image
+                    <input type="file" accept="image/*" id="chooseimage" hidden>
+                    <i class="ri-file-image-line"></i>
+                </label>
+                <button id="RESET" class="btn btn-light">Reset</button>
+                <button id="DOWNLOADIMG" class="btn btn-light">Download Image <i
+                        class="ri-download-2-line"></i></button>
+            </div>
+            <div class="bottom-panel">
+                <div class="image-div">
+                    <div class="no-image">
+                        <i class="ri-file-image-line" style="font-size: 3rem; color: white;"></i>
+                        <p>No image Chosen</p>
+                    </div>
+                    <canvas id="image-canvas"></canvas>
+                </div>
+            </div>
+        </div>
+        <div class="right-panel">
+            <h1>Features</h1>
+            <div id="filtercontainer" class="filters">
+            </div>
+            <div class="button-function"></div>
+        </div>
+    </section>
+    <script src="navbar.js"></script>
+    <script src="logic.js"></script>
+</body>
+
+</html>

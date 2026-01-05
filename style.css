@@ -1,0 +1,338 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    user-select: none;
+    font-family: sans-serif;
+    list-style: none;
+    text-decoration: none;
+    scroll-behavior: smooth !important;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+    overflow-x: hidden;
+    background: #000;
+}
+*::-webkit-scrollbar{
+    display: none;
+}
+/* Heart shape */
+.heart {
+    position: fixed;
+    top: -20px;
+    /* color: #ff4d6d; */
+    color: #D82269;
+    /* color: #D35BD3; */
+    /* color: #16B6E9; */
+    /* color: #FFAE01; */
+    /* color: #8B9B16; */
+    font-size: 20px;
+    animation: fall linear forwards;
+    pointer-events: none;
+    opacity: 0.9;
+}
+
+/* Falling animation */
+@keyframes fall {
+    0% {
+        transform: translateY(0) scale(1);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(110vh) scale(0.8);
+        opacity: 0;
+    }
+}
+
+/* navbar style */
+.navbar {
+    width: 100vw;
+    height: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.663);
+    backdrop-filter: blur(10px);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+.center {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: space-between !important;
+    align-items: center;
+    padding: 0px 12%;
+    /* position: relative; */
+}
+
+.center h1 {
+    color: white;
+    letter-spacing: 2px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    cursor: grab;
+}
+
+.center h1:active {
+    cursor: grabbing;
+}
+
+.center h1 img {
+    width: 50px;
+    height: 50px;
+}
+
+#navlinks {
+    display: none;
+    gap: 15%;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+}
+
+#navlinks li a {
+    font-size: 1.2rem;
+    color: white;
+    font-weight: bold;
+    letter-spacing: 2px;
+    transition: 0.3s ease;
+}
+
+#navlinks li a:hover {
+    color: crimson;
+}
+
+#Menuicon {
+    color: white;
+    font-weight: bolder;
+    font-size: 1.4rem;
+    cursor: grab;
+}
+
+#Menuicon:active {
+    cursor: grabbing;
+}
+
+.dropdown-menu {
+    height: 100%;
+    width: 20rem;
+    position: fixed;
+    top: 0;
+    right: -100%;
+    z-index: 1001;
+    background-color: crimson;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    transition: 0.3s linear;
+}
+
+.close-button {
+    width: 100%;
+    height: 10%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 0px 15px;
+    border-bottom: 1px solid white;
+}
+.close-button h1{
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+.close-button h1 img{
+    width: 50px;
+    height: 50px;
+}
+.close-button i{
+    color: crimson;
+    font-size: 1.5rem;
+    padding: 5px;
+    background-color: white;
+    border-radius: 8px;
+    cursor: grab;
+}
+.close-button i:active{
+    cursor: grabbing;
+}
+.dropdown-content {
+    width: 100%;
+    height: 90%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.dropdown-links{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1.3rem;
+}
+.dropdown-links li{
+    overflow: hidden;
+    position: relative;
+    padding: 5px;
+}
+.dropdown-links li::after{
+    content: '';
+    width: 100%;
+    height: 3px;
+    background-color: white;
+    position: absolute;
+    bottom: 0;
+    left: -100%;
+    transition: 0.3s ease;
+}
+.dropdown-links li:hover::after{
+    left: 0%;
+}
+.dropdown-links li a{
+    color: white;
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+.hero-section{
+    width: 100vw;
+    height: 100%;
+    position: relative;
+    z-index: 500;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 15px;
+}
+.hero-section h1{
+    color: white;
+    font-size: 3.3rem;
+    text-align: center;
+}
+.hero-section p{
+    color: white;
+    text-align: center;
+    font-size: 1.3rem;
+}
+.hero-btn-div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.2rem;
+}
+.contact-section{
+    width: 100vw;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    z-index: 500;
+    padding: 15px;
+    flex-direction: column;
+    gap: 20px;
+}
+.contact-section h1{
+    color: white;
+    font-size: 3rem;
+}
+form{
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%;
+    height: auto;
+    border: 5px solid #D82269;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+    padding: 15px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+}
+form label{
+    color: white;
+    font-size: 1.4rem;
+    font-weight: bold;
+    margin-top: 15px;
+}
+form input{
+    width: 100%;
+    padding: 15px 20px;
+    font-size: 1.3rem;
+    border-radius: 10px;
+    border: none;
+    outline: 4px solid transparent;
+    transition: 0.3s ease;
+}
+form textarea{
+    width: 100%;
+    padding: 15px 20px;
+    font-size: 1.3rem;
+    border-radius: 10px;
+    border: none;
+    outline: 4px solid transparent;
+    transition: 0.3s ease;
+}
+form input:focus,form textarea:focus{
+    outline: 4px solid #D82269;
+}
+form button{
+    margin-left: auto;
+    margin-right: auto;
+    width: 70%;
+    font-size: 1.3rem;
+    color: white;
+    padding: 10px 15px;
+    background-color: #D82269;
+    border: none;
+    border-radius: 10px;
+    cursor: grab;
+    margin-top: 15px;
+}
+form button:active{
+    cursor: grabbing;
+    transform: scale(0.9);
+}
+@media (min-width: 789px) {
+    #navlinks {
+        display: flex;
+    }
+    #Menuicon {
+        display: none;
+    }
+    .center {
+        gap: 20%;
+        padding: 0px 10%;
+    }
+    form{
+        width: 60%;
+    }
+}
+
+@media (min-width: 1000px) {
+    form{
+        width: 50%;
+    }
+    form button{
+        width: 50%;
+    }
+}
